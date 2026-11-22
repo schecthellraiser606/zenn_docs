@@ -60,9 +60,9 @@ https://man.archlinux.org/man/printf_info.3type.en
 
 ![9](/images/codeblue2026/9.png)
 
-確保してそう。Ghidraのメモリマップとの位置関係も見ておく。
-
 ![10](/images/codeblue2026/10.png)
+
+確保してそう。Ghidraのメモリマップとの位置関係も見ておく。
 
 ![11](/images/codeblue2026/11.png)
 
