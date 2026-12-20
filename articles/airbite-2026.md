@@ -1,5 +1,5 @@
 ---
-title: "【AirBite】AirbyteのRCEを見つけた話"
+title: "【AirBite】AirbyteのRCE"
 emoji: "🐙"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: [security, airbyte, 脆弱性, RCE]
