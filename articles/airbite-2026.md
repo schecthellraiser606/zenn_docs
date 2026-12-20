@@ -19,7 +19,7 @@ https://github.com/airbytehq/airbyte/security/advisories/GHSA-g35w-6r6v-h4r7
 
 このRCEの脆弱性は今年の７月頃に発見し、すぐにAirbyte公式に報告しました。
 8月10日にこの脆弱性の修正版であるv2.2.0がリリースされ、GHSA公開が10月17日となります。
-また、[JVN#12040144](https://jvn.jp/jp/JVN12040144/index.html)も登録され、注意喚起が行われています。
+また、[JVN#12040144](https://jvn.jp/jp/JVN12040144/index.html)も11月4日に登録され、注意喚起が行われています。
 
 CVEはAirbyte側から発行される手筈ですが、現時点ではまだ採番はされていないようです。
 
