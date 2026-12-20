@@ -173,6 +173,7 @@ Airbyte 2.2.0（airbyte-cdk 7.23.7）以降へのアップデートです。
 
 # 最後に
 公表まで尽力いただいた皆様。ありがとうございました。
+この場をお借りして、関係者の皆様に感謝申し上げます。
 
 # 参考
 - https://github.com/airbytehq/airbyte/security/advisories/GHSA-g35w-6r6v-h4r7
